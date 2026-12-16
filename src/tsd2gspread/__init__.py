@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 import os
 from datetime import datetime, timedelta, timezone
+from importlib.metadata import version
 
-__version__ = '0.1.11'
+__version__ = version('tsd2gspread')
 
 
-class Tsd2Gspread():
+class Tsd2Gspread:
     def __init__(self, config_file=None, **kw):
         self.log = None
         self.data = None

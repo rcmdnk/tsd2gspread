@@ -4,7 +4,7 @@ using [gspread](https://github.com/burnash/gspread).
 
 # Requirement
 
-* Python 3.6 or later
+* Python 3.12 or later
 
 # Installation
 
